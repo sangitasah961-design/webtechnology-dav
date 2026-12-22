@@ -1,0 +1,30 @@
+ <!DOCTYPE html>
+ <html>
+ <head>     
+      <title>Margin and Padding Example </title>
+        <div class="card">
+  <h2>Box model</h2>
+  <p>Exactly 300px wide, including padding and border.</p>
+</div>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  .card {
+    width: 300px;
+    padding: 20px;
+    border: 30px solid navy;
+    border-radius: 11px;
+    margin: 30px auto;      /* centred horizontally */
+    background: rgb(45, 105, 124);
+  }
+  .card h2 { margin: 0 0 10px; }
+  .card p  { margin: 0; }
+            </style>
+ </head>
+  <body>
+      <div class="box">
+        
+      </div>
+</body>
+     </body>    
+</html>
